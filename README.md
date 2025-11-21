@@ -12,7 +12,7 @@ A [Cookiecutter](https://github.com/cookiecutter/cookiecutter) template for boot
 ## Usage
 
 ```bash
-cookiecutter gh:olohmann/my-dotnet-template
+cookiecutter gh:olohmann/dotnet-cli-template
 ```
 
 You'll be prompted for:
